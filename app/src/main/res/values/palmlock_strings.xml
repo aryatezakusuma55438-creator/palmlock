@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="palmlock_accessibility_desc">Dipakai hanya untuk mengunci layar saat telapak tangan menutup sensor. Tidak membaca isi layar.</string>
+</resources>
